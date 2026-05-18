@@ -19,7 +19,7 @@ export default function InboxScreen() {
 
   if (error) {
     return (
-      <div className="page lists-show">
+      <div className="page lists-show bg-red-500">
         <div className="wrapper-message">
           <span className="icon-face-sad" />
           <p className="title-message">Oh no!</p>
